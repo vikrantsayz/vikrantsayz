@@ -57,7 +57,7 @@ I'm **𝐕ɪᴋᴋᴜ &lt;/&gt; (`Vikrant`)** from **Uttar Pradesh, India**
 <!-- ═══════════════════ VALUNE MUSIC ECOSYSTEM (ANDROID & IPHONE) ═══════════════════ -->
 <div align="center">
   <a href="https://github.com/vikrantsayz/Valune-iOS">
-    <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/featured-projects.svg" width="100%" alt="Valune Music Free Android APK and iPhone IPA PWA App" />
+    <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/valune-ecosystem.svg" width="100%" alt="Valune Music Free Android APK and iPhone IPA PWA App" />
   </a>
 </div>
 
