@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0913"/>
+      <stop offset="50%" stop-color="#140d24"/>
+      <stop offset="100%" stop-color="#0d0a18"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="860" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6d28d9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0.15" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0.88" cy="0.82" r="0.5">
+      <stop offset="0%" stop-color="#e1306c" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#e1306c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="120" y1="0" x2="740" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f3e8ff"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="858" height="238" rx="20" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="238" rx="20" fill="url(#glowLeft)"/>
+  <rect x="1" y="1" width="858" height="238" rx="20" fill="url(#glowRight)"/>
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="0" y1="54" x2="860" y2="54" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="186" x2="860" y2="186" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="660" y1="0" x2="660" y2="240" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+
+  <!-- Orbital Arcs on Right -->
+  <g opacity="0.55">
+    <ellipse cx="760" cy="120" rx="68" ry="22" stroke="#c084fc" stroke-width="1.2" transform="rotate(-22 760 120)">
+      <animateTransform attributeName="transform" type="rotate" values="-22 760 120;-16 760 120;-22 760 120" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="760" cy="120" r="28" fill="#1b1230" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="760" y="126" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">&lt;/&gt;</text>
+  </g>
+
+  <!-- Twinkling Cosmic Sparkle Stars -->
+  <path d="M90 36 L92 43 L99 45 L92 47 L90 54 L88 47 L81 45 L88 43 Z" fill="#d8b4fe">
+    <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M620 40 L621.5 45 L626.5 46.5 L621.5 48 L620 53 L618.5 48 L613.5 46.5 L618.5 45 Z" fill="#f0abfc">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.1s" repeatCount="indefinite"/>
+  </path>
+  <path d="M710 198 L711.5 202.5 L716 204 L711.5 205.5 L710 210 L708.5 205.5 L704 204 L708.5 202.5 Z" fill="#c084fc">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Live Telemetry Status Pill -->
+  <g transform="translate(46, 24)">
+    <circle cx="6" cy="6" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="10" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">ACTIVE · BUILDING AI, ANDROID &amp; WEB</text>
+  </g>
+
+  <!-- Main Display Title -->
+  <text x="46" y="122" fill="url(#titleGrad)" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="48" font-weight="700" letter-spacing="-0.5">
+    Vikrant Sayz
+  </text>
+
+  <!-- Subtitle -->
+  <text x="48" y="158" fill="#a7a3b8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" letter-spacing="0.3">
+    Student · Developer · Gamer — Crafting Apps, Automation &amp; Interfaces
+  </text>
+
+  <!-- Bottom Meta Strip -->
+  <text x="46" y="216" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">
+    UTTAR PRADESH, IN  ·  GITHUB @VIKRANTSAYZ  ·  INSTA @VIKRANT.SAYZ
+  </text>
+</svg>

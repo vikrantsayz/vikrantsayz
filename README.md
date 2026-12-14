@@ -1,56 +1,55 @@
-<!-- ═══════════════════ BANNER ═══════════════════ -->
-  <img src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966" width="100%" alt="banner"/>
+<!-- ═══════════════════ ANIMATED HERO BANNER ═══════════════════ -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/hero-banner.svg" width="100%" alt="Vikrant Sayz Banner" />
+</div>
 
 <br/>
-<!-- ═══════════════════ ROLES + BADGES ═══════════════════ -->
+
+<!-- ═══════════════════ SOCIAL & PROFILE BADGES ═══════════════════ -->
 <div align="center">
+  <a href="https://instagram.com/vikrant.sayz"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/vikrantsayz"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:vikrant.sayz@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/vikrantsayz"><img src="https://komarev.com/ghpvc/?username=vikrantsayz&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile Views" /></a>
+</div>
+
 <br/>
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vikrantsayz)
-[![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vikrant.sayz)
-[![Profile Views](https://komarev.com/ghpvc/?username=vikrantsayz&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)](https://github.com/vikrantsayz)
 <div align="center">
-<br/>
+  <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/divider-wave.svg" width="100%" alt="divider" />
+</div>
+
 <!-- ═══════════════════ GIF + ABOUT ME ═══════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="120%">
-
 <table border="0" width="100%">
-<tr>
-<td width="50%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/sasori.gif" width="100%"/>
-</td>
-<td width="50%" valign="middle" align="left">
+  <tr>
+    <td width="46%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/sasori.gif" width="100%" alt="Sasori" />
+    </td>
+    <td width="54%" valign="middle" align="left">
 
-### 👨‍💻 About Me
-I'm **𝐕ɪᴋʀᴀɴᴛ** from **Uttar Pradesh** 🇮🇳
-- 🔭 I'm a student and a gamer
-- ⚡ Learning **AI, LLMs, Python, JavaScript, Web Dev** etc.
-- 🎮 In free time — **Playing Video Games**
+### About Me
+I'm **𝐕ɪᴋᴋᴜ &lt;/&gt; (`Vikrant`)** from **Uttar Pradesh, India**
 
-<br/>
-📬 Contact -  
-  <a href="mailto:vikrant.sayz@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-</td>
-</tr>
+- **Builder &amp; Student** — shipping Android, iOS &amp; full-stack web apps
+- **Exploring** — AI Agents, LLMs, Python, JavaScript, Kotlin &amp; Jetpack Compose
+- **Offline Hours** — Gaming &amp; crafting clean interfaces
+
+**Featured Project:** [`Valune-iOS`](https://github.com/vikrantsayz/Valune-iOS) — Online &amp; Offline Music Player
+
+    </td>
+  </tr>
 </table>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="50%">
 
 <br/>
 
-<!-- ═══════════════════ TROPHIES ═══════════════════ -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
+<!-- ═══════════════════ TECH STACK ═══════════════════ -->
 <div align="center">
-
-<!-- ═══════════════════ FOOTER ═══════════════════ -->
-
-
-<div align="center">
-
+  <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+</div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
-
+<!-- ═══════════════════ FOOTER WAVE ═══════════════════ -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,50:6d28d9,100:140d24&height=100&section=footer" width="100%" alt="footer" />
 </div>
