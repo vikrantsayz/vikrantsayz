@@ -52,6 +52,6 @@
   <g transform="translate(645, 110)">
     <rect width="187" height="46" rx="12" fill="#1b142d" stroke="#34d399" stroke-opacity="0.45"/>
     <circle cx="22" cy="23" r="5" fill="#34d399"/>
-    <text x="38" y="28" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">PC &amp; Mobile Gaming</text>
+    <text x="38" y="28" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Git &amp; Cloud CI/CD</text>
   </g>
 </svg>

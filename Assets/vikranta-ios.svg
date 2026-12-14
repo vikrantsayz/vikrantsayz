@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 172" width="418" height="172" fill="none">
+  <defs>
+    <linearGradient id="iosGlow" x1="0" y1="0" x2="418" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141026"/>
+      <stop offset="100%" stop-color="#1e102c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="416" height="170" rx="16" fill="url(#iosGlow)" stroke="#c084fc" stroke-opacity="0.48" stroke-width="1.2"/>
+  <circle cx="24" cy="28" r="4.5" fill="#e879f9">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="32" fill="#f3e8ff" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1">IPHONE IPA + PWA · SAFARI &amp; IOS</text>
+
+  <!-- Animated Equalizer Bars -->
+  <g transform="translate(362, 18)">
+    <rect x="0" y="6" width="3.5" height="12" rx="1.5" fill="#c084fc">
+      <animate attributeName="height" values="7;16;9;13;7" dur="1.15s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="11;2;9;5;11" dur="1.15s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="7" y="2" width="3.5" height="16" rx="1.5" fill="#e879f9">
+      <animate attributeName="height" values="15;6;16;8;15" dur="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="3;12;2;10;3" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="14" y="8" width="3.5" height="10" rx="1.5" fill="#c084fc">
+      <animate attributeName="height" values="9;16;6;14;9" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="9;2;12;4;9" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="21" y="4" width="3.5" height="14" rx="1.5" fill="#f0abfc">
+      <animate attributeName="height" values="13;6;15;10;13" dur="1.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="5;12;3;8;5" dur="1.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="22" y="68" fill="#ffffff" font-family="Georgia, serif" font-style="italic" font-size="24" font-weight="700">Vikranta — iPhone</text>
+  <text x="22" y="95" fill="#b4b0c4" font-family="system-ui, sans-serif" font-size="12.5">Installable iOS PWA &amp; IPA build with background</text>
+  <text x="22" y="113" fill="#b4b0c4" font-family="system-ui, sans-serif" font-size="12.5">audio, lock-screen controls &amp; free streaming.</text>
+
+  <rect x="22" y="133" width="154" height="20" rx="10" fill="#231438"/>
+  <text x="99" y="146" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700">REACT · JS · CAPACITOR</text>
+  <rect x="184" y="133" width="98" height="20" rx="10" fill="#2b1224"/>
+  <text x="233" y="146" text-anchor="middle" fill="#f9a8d4" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700">IPA + IOS PWA</text>
+</svg>
