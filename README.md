@@ -36,8 +36,8 @@ I'm **𝐕ɪᴋᴋᴜ &lt;/&gt; (`Vikrant`)** from **Uttar Pradesh, India**
 
 **Featured Project:** [`Valune-iOS`](https://github.com/vikrantsayz/Valune-iOS) — Online &amp; Offline Music Player
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <br/>
