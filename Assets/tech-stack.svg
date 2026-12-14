@@ -1,35 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 124" width="860" height="124" fill="none">
-  <rect x="1" y="1" width="858" height="122" rx="16" fill="#0f0c1a" stroke="#a855f7" stroke-opacity="0.28" stroke-width="1.2"/>
-  <text x="28" y="34" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">CORE STACK &amp; INTERESTS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176" fill="none">
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0c1a"/>
+      <stop offset="100%" stop-color="#140e24"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="174" rx="18" fill="url(#stackBg)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1.2"/>
+  <text x="28" y="34" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">CORE STACK · LANGUAGES &amp; CRAFT</text>
+  <circle cx="826" cy="30" r="4" fill="#facc15">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
 
-  <!-- Pill 1 -->
+  <!-- Row 1 -->
   <g transform="translate(28, 52)">
-    <rect width="122" height="44" rx="12" fill="#1a142b" stroke="#8b5cf6" stroke-opacity="0.4"/>
-    <text x="61" y="27" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Python &amp; AI</text>
+    <rect width="190" height="46" rx="12" fill="#1b142d" stroke="#facc15" stroke-opacity="0.55"/>
+    <circle cx="22" cy="23" r="5" fill="#facc15"/>
+    <text x="38" y="28" fill="#fef08a" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">JavaScript (ES6+)</text>
   </g>
-  <!-- Pill 2 -->
-  <g transform="translate(164, 52)">
-    <rect width="136" height="44" rx="12" fill="#1a142b" stroke="#8b5cf6" stroke-opacity="0.4"/>
-    <text x="68" y="27" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Kotlin / Android</text>
+  <g transform="translate(232, 52)">
+    <rect width="190" height="46" rx="12" fill="#1b142d" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <circle cx="22" cy="23" r="5" fill="#38bdf8"/>
+    <text x="38" y="28" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Python &amp; AI</text>
   </g>
-  <!-- Pill 3 -->
-  <g transform="translate(314, 52)">
-    <rect width="144" height="44" rx="12" fill="#1a142b" stroke="#8b5cf6" stroke-opacity="0.4"/>
-    <text x="72" y="27" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">React &amp; Node.js</text>
+  <g transform="translate(436, 52)">
+    <rect width="195" height="46" rx="12" fill="#1b142d" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <circle cx="22" cy="23" r="5" fill="#a855f7"/>
+    <text x="38" y="28" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Kotlin &amp; Compose</text>
   </g>
-  <!-- Pill 4 -->
-  <g transform="translate(472, 52)">
-    <rect width="122" height="44" rx="12" fill="#1a142b" stroke="#8b5cf6" stroke-opacity="0.4"/>
-    <text x="61" y="27" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">LLMs &amp; Agents</text>
+  <g transform="translate(645, 52)">
+    <rect width="187" height="46" rx="12" fill="#1b142d" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <circle cx="22" cy="23" r="5" fill="#34d399"/>
+    <text x="38" y="28" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">React &amp; Node.js</text>
   </g>
-  <!-- Pill 5 -->
-  <g transform="translate(608, 52)">
-    <rect width="114" height="44" rx="12" fill="#1a142b" stroke="#8b5cf6" stroke-opacity="0.4"/>
-    <text x="57" y="27" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">UI / Motion</text>
+
+  <!-- Row 2 -->
+  <g transform="translate(28, 110)">
+    <rect width="190" height="46" rx="12" fill="#1b142d" stroke="#8b5cf6" stroke-opacity="0.38"/>
+    <circle cx="22" cy="23" r="5" fill="#e879f9"/>
+    <text x="38" y="28" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="13" font-weight="600">LLMs &amp; AI Agents</text>
   </g>
-  <!-- Pill 6 -->
-  <g transform="translate(736, 52)">
-    <rect width="96" height="44" rx="12" fill="#1a142b" stroke="#34d399" stroke-opacity="0.45"/>
-    <text x="48" y="27" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Gaming</text>
+  <g transform="translate(232, 110)">
+    <rect width="190" height="46" rx="12" fill="#1b142d" stroke="#8b5cf6" stroke-opacity="0.38"/>
+    <circle cx="22" cy="23" r="5" fill="#fb7185"/>
+    <text x="38" y="28" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Android &amp; iOS PWA</text>
+  </g>
+  <g transform="translate(436, 110)">
+    <rect width="195" height="46" rx="12" fill="#1b142d" stroke="#8b5cf6" stroke-opacity="0.38"/>
+    <circle cx="22" cy="23" r="5" fill="#c084fc"/>
+    <text x="38" y="28" fill="#e5e7eb" font-family="system-ui, sans-serif" font-size="13" font-weight="600">UI Craft &amp; Motion</text>
+  </g>
+  <g transform="translate(645, 110)">
+    <rect width="187" height="46" rx="12" fill="#1b142d" stroke="#34d399" stroke-opacity="0.45"/>
+    <circle cx="22" cy="23" r="5" fill="#34d399"/>
+    <text x="38" y="28" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">PC &amp; Mobile Gaming</text>
   </g>
 </svg>

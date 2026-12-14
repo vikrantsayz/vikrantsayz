@@ -30,11 +30,9 @@
 ### About Me
 I'm **𝐕ɪᴋᴋᴜ &lt;/&gt; (`Vikrant`)** from **Uttar Pradesh, India**
 
-- **Builder &amp; Student** — shipping Android, iOS &amp; full-stack web apps
-- **Exploring** — AI Agents, LLMs, Python, JavaScript, Kotlin &amp; Jetpack Compose
-- **Offline Hours** — Gaming &amp; crafting clean interfaces
-
-**Featured Project:** [`Valune-iOS`](https://github.com/vikrantsayz/Valune-iOS) — Online &amp; Offline Music Player
+- **Builder &amp; Student** — shipping Android APKs, iOS PWAs &amp; web apps
+- **Tech Learned** — **JavaScript (ES6+)**, **Python**, **AI &amp; LLMs**, **Kotlin / Compose**, **React &amp; Node.js**
+- **Offline Hours** — PC/Mobile Gaming &amp; experimenting with clean UI motion
 
 </td>
 </tr>
@@ -42,9 +40,25 @@ I'm **𝐕ɪᴋᴋᴜ &lt;/&gt; (`Vikrant`)** from **Uttar Pradesh, India**
 
 <br/>
 
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
+<!-- ═══════════════════ TECH STACK (WITH JS) ═══════════════════ -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+</div>
+
+<br/>
+
+<!-- ═══════════════════ FEATURED BUILDS ═══════════════════ -->
+<div align="center">
+  <a href="https://github.com/vikrantsayz/Valune-iOS">
+    <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/featured-projects.svg" width="100%" alt="Featured Builds" />
+  </a>
+</div>
+
+<br/>
+
+<!-- ═══════════════════ QUOTE BANNER ═══════════════════ -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vikrantsayz/vikrantsayz/main/Assets/quote-banner.svg" width="100%" alt="Quote" />
 </div>
 
 <br/>
